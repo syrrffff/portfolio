@@ -1,8 +1,26 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Globe } from 'lucide-react';
 
 const Contact = () => {
+  const [emailHref, setEmailHref] = useState(
+    'https://mail.google.com/mail/?view=cm&fs=1&to=syrfff460@gmail.com&su=Project%20Inquiry%20from%20Portfolio'
+  );
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const mobileCheck = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+      navigator.userAgent
+    );
+    setIsMobile(mobileCheck);
+
+    if (mobileCheck) {
+      setEmailHref(
+        'mailto:syrfff460@gmail.com?subject=Project%20Inquiry%20from%20Portfolio'
+      );
+    }
+  }, []);
+
   return (
     <footer id="contact" className="bg-[#070B16] border-t border-blue-900/50 pt-20 pb-10">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -23,16 +41,16 @@ const Contact = () => {
 
           <div className="flex flex-wrap justify-center gap-4 pt-4">
             <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=syrfff460@gmail.com&su=Project%20Inquiry%20from%20Portfolio"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all shadow-[0_0_20px_rgba(37,99,235,0.35)]"
+              href={emailHref}
+              target={isMobile ? undefined : '_blank'}
+              rel={isMobile ? undefined : 'noopener noreferrer'}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all shadow-[0_0_20px_rgba(37,99,235,0.35)]"
             >
-            <Mail className="w-4 h-4" />
-            <span>Send an Email</span>
+              <Mail className="w-4 h-4" />
+              <span>Send an Email</span>
             </a>
             <a
-              href="https://github.com/syrrffff"
+              href="https://github.com"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#0A1128] hover:bg-blue-950 text-slate-200 border border-blue-800/60 font-mono text-sm transition-all"
