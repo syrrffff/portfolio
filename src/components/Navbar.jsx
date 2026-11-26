@@ -6,6 +6,7 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
+    { name: '// about', href: '#about' },
     { name: '// stack', href: '#skills' },
     { name: '// projects', href: '#projects' },
     { name: '// contact', href: '#contact' },

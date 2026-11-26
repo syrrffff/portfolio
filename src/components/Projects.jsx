@@ -16,7 +16,7 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'Riff Fashion E-Commerce & Admin System',
+      title: 'Fashion E-Commerce & Admin System',
       category: 'Full-Stack Web Application',
       description:
         'A complete online fashion storefront and administrative dashboard. Features real-time checkout with Midtrans payment gateway, automated shipping tracking via Biteship webhooks, and a self-hosted Laravel REST API.',

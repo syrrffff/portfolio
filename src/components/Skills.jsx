@@ -7,12 +7,12 @@ const Skills = () => {
     {
       title: 'Frontend Development',
       icon: <Layout className="w-6 h-6 text-blue-400" />,
-      skills: ['React.js', 'Vite', 'JavaScript (ES6+)', 'Tailwind CSS', 'Responsive UI/UX', 'Framer Motion'],
+      skills: ['Css','Bootstrap', 'React.js', 'Vite', 'JavaScript (ES6+)', 'Tailwind CSS', 'Responsive UI/UX', 'Framer Motion'],
     },
     {
       title: 'Backend & Database',
       icon: <Server className="w-6 h-6 text-blue-400" />,
-      skills: ['Laravel', 'PHP 8+', 'MySQL', 'RESTful APIs', 'Webhook Handlers', 'Authentication & Security'],
+      skills: ['Laravel','CodeIgniter', 'PHP 8+', 'MySQL', 'RESTful APIs', 'Webhook Handlers', 'Authentication & Security'],
     },
     {
       title: 'DevOps & Integrations',

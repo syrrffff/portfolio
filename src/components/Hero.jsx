@@ -60,13 +60,6 @@ const Hero = () => {
               Web Applications.
             </motion.h1>
 
-            <motion.p
-              variants={itemVariants}
-              className="text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed"
-            >
-              Hi, I'm <span className="text-white font-semibold">Syarif</span>. I architect end-to-end digital solutions—combining responsive React interfaces with robust Laravel & MySQL REST APIs, payment gateways, and self-hosted cloud infrastructure.
-            </motion.p>
-
             <motion.div
               variants={itemVariants}
               className="flex flex-wrap items-center gap-4 pt-2"
