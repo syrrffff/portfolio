@@ -25,7 +25,7 @@ const Hero = () => {
 
   return (
     <section
-      id="about"
+      id="hero"
       className="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden"
     >
       {/* Background Ambient Glow */}
