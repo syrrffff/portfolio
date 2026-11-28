@@ -44,6 +44,14 @@ const Projects = () => {
       icon: <Layers className="w-6 h-6 text-blue-400" />,
     },
     {
+      title: 'Company Profile',
+      category: 'Frontend Architecture',
+      description:
+        'Modern hydro-tech company profile built with React, Vite, and Tailwind CSS to showcase submersible pump engineering services, commercial client portfolios, and interactive field maintenance galleries.',
+      tech: ['React', 'Tailwind CSS'],
+      liveUrl: 'https://company.syrrfff.my.id',
+      icon: <Code2 className="w-6 h-6 text-blue-400" />,
+    },{
       title: 'Personal Developer Portfolio',
       category: 'Frontend Architecture',
       description:
