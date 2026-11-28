@@ -119,7 +119,7 @@ const Contact = () => {
           <div className="flex items-center gap-2 text-slate-400">
             <span>syrrfff.my.id</span>
           </div>
-          <p>© {new Date().getFullYear()} Syrrfff. Built with React, Tailwind CSS & Framer Motion.</p>
+          <p>© {new Date().getFullYear()} Syrrfff. Seluruh hak cipta dilindungi</p>
           <div className="flex items-center gap-1 text-blue-400">
             <Globe className="w-3.5 h-3.5" />
             <span>Bandung, ID</span>
